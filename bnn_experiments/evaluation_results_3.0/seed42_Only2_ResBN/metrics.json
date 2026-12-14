@@ -1,0 +1,22 @@
+{
+    "seed": 42,
+    "exp_name": "Only2_ResBN",
+    "h_dim": 64,
+    "use_res_bn": true,
+    "pos_weight": 1.0,
+    "best_epoch": 65,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.8459404264601624,
+    "pr_auc": 0.01873557648171227,
+    "balanced_accuracy": 0.7566652596753376,
+    "sensitivity": 0.6432,
+    "specificity": 0.8701305193506753,
+    "youden_j": 0.5133305193506752,
+    "accuracy": 0.8694877848723654,
+    "f1": 0.027158492095662748,
+    "tn": 191467,
+    "fp": 28577,
+    "fn": 223,
+    "tp": 402
+}

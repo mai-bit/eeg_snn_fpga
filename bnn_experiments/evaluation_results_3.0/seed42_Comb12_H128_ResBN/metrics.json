@@ -1,0 +1,22 @@
+{
+    "seed": 42,
+    "exp_name": "Comb12_H128_ResBN",
+    "h_dim": 128,
+    "use_res_bn": true,
+    "pos_weight": 1.0,
+    "best_epoch": 7,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.7596170584065005,
+    "pr_auc": 0.014757935459611127,
+    "balanced_accuracy": 0.664305120794023,
+    "sensitivity": 0.448,
+    "specificity": 0.880610241588046,
+    "youden_j": 0.3286102415880461,
+    "accuracy": 0.879384961186211,
+    "f1": 0.020606417427141595,
+    "tn": 193773,
+    "fp": 26271,
+    "fn": 345,
+    "tp": 280
+}

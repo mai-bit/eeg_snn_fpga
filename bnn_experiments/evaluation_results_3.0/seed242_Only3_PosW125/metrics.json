@@ -1,0 +1,22 @@
+{
+    "seed": 242,
+    "exp_name": "Only3_PosW125",
+    "h_dim": 64,
+    "use_res_bn": false,
+    "pos_weight": 1.25,
+    "best_epoch": 34,
+    "best_val_threshold": 0.37,
+    "threshold": 0.37,
+    "auc": 0.8754470774913319,
+    "pr_auc": 0.02699102584751099,
+    "balanced_accuracy": 0.8071665773989039,
+    "sensitivity": 0.8562577447335812,
+    "specificity": 0.7580754100642266,
+    "youden_j": 0.6143331547978077,
+    "accuracy": 0.758398681343789,
+    "f1": 0.02280603320241592,
+    "tn": 185191,
+    "fp": 59100,
+    "fn": 116,
+    "tp": 691
+}

@@ -1,0 +1,25 @@
+﻿特征维度,模型名称,层名称,算子类型,输入->输出,二值权重数 (1-bit),非二值参数数 (权重+偏置),BN折叠阈值参数数,高精度 MAC 数,二值 XNOR-Popcount 数,二值残差加法数
+7,FC,fc1 (Linear+ReLU),高精度 MAC (FP32/INT16),7 -> 64,0,512,0,448,0,0
+7,FC,fc2 (Linear+ReLU),高精度 MAC (FP32/INT16),64 -> 64,0,4160,0,4096,0,0
+7,FC,fc3 (Linear 输出),高精度 MAC (FP32/INT16),64 -> 2,0,130,0,128,0,0
+7,STE_BN_BNN,bl1 + bn1 + sign,1-bit权重×连续输入 + BN折叠阈值,7 -> 64,448,0,64,448,0,0
+7,STE_BN_BNN,bl2 + bn2 + sign,纯二值 XNOR-Popcount + BN折叠阈值,64 -> 64,4096,0,64,0,4096,0
+7,STE_BN_BNN,bl3 (1-bit权重输出),1-bit权重×二值激活 + 偏置,64 -> 2,128,2,0,0,128,0
+7,Temp3W_Res_STE_BN_BNN,temp_conv(k=3) + temp_bn,3窗移位寄存器 + 1D卷积(BN可折叠),[3×7] -> 7,0,154,0,147,0,0
+7,Temp3W_Res_STE_BN_BNN,in_bl + in_bn + sign (h0),1-bit权重×连续特征 + BN折叠阈值,7 -> 64,448,0,64,448,0,0
+7,Temp3W_Res_STE_BN_BNN,res_bl1 + res_bn1 + sign (h1),纯二值 XNOR-Popcount + BN折叠阈值,64 -> 64,4096,0,64,0,4096,0
+7,Temp3W_Res_STE_BN_BNN,res_bl2 + res_bn2 + sign (h2),纯二值 XNOR-Popcount + BN折叠阈值,64 -> 64,4096,0,64,0,4096,0
+7,Temp3W_Res_STE_BN_BNN,binary_act(h0 + h2),跨两层同维二值相加 + 符号判决,64 + 64 -> 64,0,0,0,0,0,64
+7,Temp3W_Res_STE_BN_BNN,out_bl (1-bit权重输出),1-bit权重×二值激活 + 偏置,64 -> 2,128,2,0,0,128,0
+27,FC,fc1 (Linear+ReLU),高精度 MAC (FP32/INT16),27 -> 64,0,1792,0,1728,0,0
+27,FC,fc2 (Linear+ReLU),高精度 MAC (FP32/INT16),64 -> 64,0,4160,0,4096,0,0
+27,FC,fc3 (Linear 输出),高精度 MAC (FP32/INT16),64 -> 2,0,130,0,128,0,0
+27,STE_BN_BNN,bl1 + bn1 + sign,1-bit权重×连续输入 + BN折叠阈值,27 -> 64,1728,0,64,1728,0,0
+27,STE_BN_BNN,bl2 + bn2 + sign,纯二值 XNOR-Popcount + BN折叠阈值,64 -> 64,4096,0,64,0,4096,0
+27,STE_BN_BNN,bl3 (1-bit权重输出),1-bit权重×二值激活 + 偏置,64 -> 2,128,2,0,0,128,0
+27,Temp3W_Res_STE_BN_BNN,temp_conv(k=3) + temp_bn,3窗移位寄存器 + 1D卷积(BN可折叠),[3×27] -> 27,0,2214,0,2187,0,0
+27,Temp3W_Res_STE_BN_BNN,in_bl + in_bn + sign (h0),1-bit权重×连续特征 + BN折叠阈值,27 -> 64,1728,0,64,1728,0,0
+27,Temp3W_Res_STE_BN_BNN,res_bl1 + res_bn1 + sign (h1),纯二值 XNOR-Popcount + BN折叠阈值,64 -> 64,4096,0,64,0,4096,0
+27,Temp3W_Res_STE_BN_BNN,res_bl2 + res_bn2 + sign (h2),纯二值 XNOR-Popcount + BN折叠阈值,64 -> 64,4096,0,64,0,4096,0
+27,Temp3W_Res_STE_BN_BNN,binary_act(h0 + h2),跨两层同维二值相加 + 符号判决,64 + 64 -> 64,0,0,0,0,0,64
+27,Temp3W_Res_STE_BN_BNN,out_bl (1-bit权重输出),1-bit权重×二值激活 + 偏置,64 -> 2,128,2,0,0,128,0

@@ -1,0 +1,22 @@
+{
+    "seed": 42,
+    "exp_name": "Base_H64",
+    "use_cosine": false,
+    "post_smooth_3w": false,
+    "ste_clip": 1.0,
+    "best_epoch": 29,
+    "best_val_threshold": 0.33,
+    "threshold": 0.33,
+    "auc": 0.8331717874606898,
+    "pr_auc": 0.020558478343143054,
+    "balanced_accuracy": 0.7793971387540674,
+    "sensitivity": 0.712,
+    "specificity": 0.8467942775081347,
+    "youden_j": 0.5587942775081347,
+    "accuracy": 0.8464125001699377,
+    "f1": 0.02558794778908631,
+    "tn": 186332,
+    "fp": 33712,
+    "fn": 180,
+    "tp": 445
+}

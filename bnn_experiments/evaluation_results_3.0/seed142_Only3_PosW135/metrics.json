@@ -1,0 +1,22 @@
+{
+    "seed": 142,
+    "exp_name": "Only3_PosW135",
+    "h_dim": 64,
+    "use_res_bn": false,
+    "pos_weight": 1.35,
+    "best_epoch": 9,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.8607416131996345,
+    "pr_auc": 0.011540299765683782,
+    "balanced_accuracy": 0.8020996390071256,
+    "sensitivity": 0.7364130434782609,
+    "specificity": 0.8677862345359901,
+    "youden_j": 0.6041992780142511,
+    "accuracy": 0.8675392482923864,
+    "f1": 0.020476010578012845,
+    "tn": 169542,
+    "fp": 25831,
+    "fn": 97,
+    "tp": 271
+}

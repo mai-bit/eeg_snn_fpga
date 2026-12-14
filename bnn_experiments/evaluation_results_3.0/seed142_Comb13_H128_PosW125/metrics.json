@@ -1,0 +1,22 @@
+{
+    "seed": 142,
+    "exp_name": "Comb13_H128_PosW125",
+    "h_dim": 128,
+    "use_res_bn": false,
+    "pos_weight": 1.25,
+    "best_epoch": 18,
+    "best_val_threshold": 0.46,
+    "threshold": 0.46,
+    "auc": 0.8791629400529066,
+    "pr_auc": 0.027858832651716008,
+    "balanced_accuracy": 0.7961460675332513,
+    "sensitivity": 0.717391304347826,
+    "specificity": 0.8749008307186766,
+    "youden_j": 0.5922921350665027,
+    "accuracy": 0.8746047072406905,
+    "f1": 0.021058509153272443,
+    "tn": 170932,
+    "fp": 24441,
+    "fn": 104,
+    "tp": 264
+}

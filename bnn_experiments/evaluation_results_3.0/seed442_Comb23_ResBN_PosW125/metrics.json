@@ -1,0 +1,22 @@
+{
+    "seed": 442,
+    "exp_name": "Comb23_ResBN_PosW125",
+    "h_dim": 64,
+    "use_res_bn": true,
+    "pos_weight": 1.25,
+    "best_epoch": 8,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.8278082729715976,
+    "pr_auc": 0.028461946694919783,
+    "balanced_accuracy": 0.7599993503141967,
+    "sensitivity": 0.7260162601626017,
+    "specificity": 0.7939824404657918,
+    "youden_j": 0.5199987006283935,
+    "accuracy": 0.7935677185393175,
+    "f1": 0.04115397022904281,
+    "tn": 159072,
+    "fp": 41275,
+    "fn": 337,
+    "tp": 893
+}

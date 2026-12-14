@@ -1,0 +1,22 @@
+{
+    "seed": 342,
+    "exp_name": "Only1_H128",
+    "h_dim": 128,
+    "use_res_bn": false,
+    "pos_weight": 1.0,
+    "best_epoch": 4,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.8154144455385289,
+    "pr_auc": 0.014539854366070928,
+    "balanced_accuracy": 0.7388423751394881,
+    "sensitivity": 0.6232558139534884,
+    "specificity": 0.854428936325488,
+    "youden_j": 0.4776847502789763,
+    "accuracy": 0.8537830251205344,
+    "f1": 0.02326540356360006,
+    "tn": 262255,
+    "fp": 44681,
+    "fn": 324,
+    "tp": 536
+}

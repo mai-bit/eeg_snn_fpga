@@ -1,0 +1,22 @@
+{
+    "seed": 42,
+    "exp_name": "Only3B_SteClip20",
+    "use_cosine": false,
+    "post_smooth_3w": false,
+    "ste_clip": 2.0,
+    "best_epoch": 5,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.7855851447892239,
+    "pr_auc": 0.019672349012427166,
+    "balanced_accuracy": 0.7014068531748197,
+    "sensitivity": 0.5168,
+    "specificity": 0.8860137063496392,
+    "youden_j": 0.4028137063496393,
+    "accuracy": 0.8849679837222265,
+    "f1": 0.024817518248175182,
+    "tn": 194962,
+    "fp": 25082,
+    "fn": 302,
+    "tp": 323
+}

@@ -1,0 +1,6 @@
+﻿exp_name,use_cosine,post_smooth_3w,ste_clip,bal_acc_mean,bal_acc_str,auc_str,sens_str,spec_str
+Base_H64,False,False,1.0,0.7925,0.7925 ± 0.0190,0.8567 ± 0.0162,0.7376 ± 0.0540,0.8473 ± 0.0326
+Only2A_CosineLR,True,False,1.0,0.7723,0.7723 ± 0.0379,0.8463 ± 0.0331,0.6979 ± 0.0904,0.8468 ± 0.0328
+Only2B_PostSmooth3W,False,True,1.0,0.6678,0.6678 ± 0.0582,0.7602 ± 0.0498,0.5766 ± 0.2272,0.7589 ± 0.1235
+Only3A_SteClip15,False,False,1.5,0.788,0.7880 ± 0.0301,0.8584 ± 0.0257,0.7683 ± 0.0673,0.8077 ± 0.0288
+Only3B_SteClip20,False,False,2.0,0.7505,0.7505 ± 0.0423,0.8419 ± 0.0375,0.5936 ± 0.0854,0.9073 ± 0.0164

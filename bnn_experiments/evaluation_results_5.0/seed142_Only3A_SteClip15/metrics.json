@@ -1,0 +1,22 @@
+{
+    "seed": 142,
+    "exp_name": "Only3A_SteClip15",
+    "use_cosine": false,
+    "post_smooth_3w": false,
+    "ste_clip": 1.5,
+    "best_epoch": 10,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.8770388675708161,
+    "pr_auc": 0.024096696381764475,
+    "balanced_accuracy": 0.8166935879507181,
+    "sensitivity": 0.8070652173913043,
+    "specificity": 0.8263219585101319,
+    "youden_j": 0.6333871759014362,
+    "accuracy": 0.8262857551560481,
+    "f1": 0.017169118709714715,
+    "tn": 161441,
+    "fp": 33932,
+    "fn": 71,
+    "tp": 297
+}

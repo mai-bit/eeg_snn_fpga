@@ -1,0 +1,6 @@
+﻿subset,metric,value,rand_mean,rand_std,cohen_d
+Exact_Top6_Plus_Rank9,inter,0.5576,0.4627,0.0506,1.876
+Exact_Top6_Plus_Rank9,intra_micro,0.2213,0.3071,0.0356,2.4135
+Exact_Top6_Plus_Rank9,intra_macro,0.2373,0.302,0.0297,2.1797
+Exact_Top6_Plus_Rank9,J_micro,2.5267,1.5442,0.3378,2.9083
+Exact_Top6_Plus_Rank9,J_macro,2.3534,1.5624,0.3174,2.4918

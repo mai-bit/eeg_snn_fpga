@@ -1,0 +1,22 @@
+{
+    "seed": 342,
+    "exp_name": "Only2A_CosineLR",
+    "use_cosine": true,
+    "post_smooth_3w": false,
+    "ste_clip": 1.0,
+    "best_epoch": 24,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.8074964154333211,
+    "pr_auc": 0.01463602869026275,
+    "balanced_accuracy": 0.7299910866957493,
+    "sensitivity": 0.5941860465116279,
+    "specificity": 0.8657961268798707,
+    "youden_j": 0.4599821733914986,
+    "accuracy": 0.8650372324526635,
+    "f1": 0.024011465357235157,
+    "tn": 265744,
+    "fp": 41192,
+    "fn": 349,
+    "tp": 511
+}

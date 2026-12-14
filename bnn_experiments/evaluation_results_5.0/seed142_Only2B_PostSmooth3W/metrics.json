@@ -1,0 +1,22 @@
+{
+    "seed": 142,
+    "exp_name": "Only2B_PostSmooth3W",
+    "use_cosine": false,
+    "post_smooth_3w": true,
+    "ste_clip": 1.0,
+    "best_epoch": 13,
+    "best_val_threshold": 0.3,
+    "threshold": 0.3,
+    "auc": 0.7729522433565761,
+    "pr_auc": 0.004761867470089219,
+    "balanced_accuracy": 0.6708929563717474,
+    "sensitivity": 0.5217391304347826,
+    "specificity": 0.8200467823087121,
+    "youden_j": 0.3417859127434948,
+    "accuracy": 0.8194859533771668,
+    "f1": 0.010750881908281539,
+    "tn": 160215,
+    "fp": 35158,
+    "fn": 176,
+    "tp": 192
+}
