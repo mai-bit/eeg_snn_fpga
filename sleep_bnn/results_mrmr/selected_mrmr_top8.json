@@ -1,0 +1,22 @@
+{
+  "indices": [
+    12,
+    5,
+    1,
+    2,
+    9,
+    7,
+    3,
+    0
+  ],
+  "names": [
+    "log_delta_beta",
+    "waveform_length",
+    "rms",
+    "zcr",
+    "sigma_rel",
+    "theta_rel",
+    "hj_mob",
+    "var"
+  ]
+}
