@@ -1,0 +1,22 @@
+{
+    "fold": 3,
+    "exp_name": "Base_H64_Clip10_W100",
+    "h_dim": 64,
+    "ste_clip": 1.0,
+    "pos_weight": 1.0,
+    "best_epoch": 16,
+    "best_val_threshold": 0.38,
+    "threshold": 0.38,
+    "auc": 0.8164445932152012,
+    "pr_auc": 0.014932521793842489,
+    "balanced_accuracy": 0.7433220321061456,
+    "sensitivity": 0.6408317580340265,
+    "specificity": 0.8458123061782645,
+    "youden_j": 0.4866440642122911,
+    "accuracy": 0.8451937502495679,
+    "f1": 0.02437446074201898,
+    "tn": 147826,
+    "fp": 26948,
+    "fn": 190,
+    "tp": 339
+}

@@ -1,0 +1,22 @@
+{
+    "fold": 5,
+    "exp_name": "EffComb_H128_Clip20_W120",
+    "h_dim": 128,
+    "ste_clip": 2.0,
+    "pos_weight": 1.2,
+    "best_epoch": 10,
+    "best_val_threshold": 0.4,
+    "threshold": 0.4,
+    "auc": 0.8168172413897818,
+    "pr_auc": 0.020733212593321507,
+    "balanced_accuracy": 0.7296905451174055,
+    "sensitivity": 0.6944444444444444,
+    "specificity": 0.7649366457903666,
+    "youden_j": 0.459381090234811,
+    "accuracy": 0.7646021254291974,
+    "f1": 0.027236647557780602,
+    "tn": 121283,
+    "fp": 37270,
+    "fn": 231,
+    "tp": 525
+}
